@@ -1,0 +1,1 @@
+This project focuses on building an LSTM-based model to predict stock market trends (specifically NIFTY/Trade data) and perform real-time prediction. The repository contains Jupyter notebooks for data preprocessing, model training, real-time inference, and experiments with techniques like Elastic Weight Consolidation (EWC).
